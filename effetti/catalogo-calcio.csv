@@ -1,0 +1,3 @@
+file,descrizione,durata_secondi,strumento,data
+calcio-tv-zapping-01.mp3,"Cambio canale di un vecchio televisore: scatto e fruscio di statica, per passare da una partita all'altra (Domenica al campo)",0.37,"sintetizzato in Python (hfcalcio/sfx/tv_sfx.py), gratuito",2026-12-04
+calcio-tv-spegnimento-01.mp3,"Spegnimento di un televisore a tubo catodico: colpo sordo, fischio che scende e coda di statica (chiusura di Domenica al campo)",1.04,"sintetizzato in Python (hfcalcio/sfx/tv_sfx.py), gratuito",2026-12-04

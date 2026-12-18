@@ -1,0 +1,160 @@
+{
+ "dipinto-qui-centocelle-acquedotto-alessandrino": {
+  "slug": "dipinto-qui-centocelle-acquedotto-alessandrino",
+  "v2": true,
+  "photo": "dipinto-qui-centocelle-acquedotto-alessandrino.jpg",
+  "style": "van_gogh",
+  "area": "Centocelle",
+  "gender": "m",
+  "place": "Acquedotto Alessandrino",
+  "meta": "Alessandrino (zona vicina) · del 226 d.C. · l'ultimo grande acquedotto di Roma antica",
+  "domanda": "Ci passi mai sotto gli archi dell'Acquedotto Alessandrino?",
+  "credit": "Foto: vincenzo pentangelo, CC BY-SA 4.0 · Wikimedia Commons",
+  "seed": 7
+ },
+ "dipinto-qui-garbatella-fontana-della-carlotta": {
+  "slug": "dipinto-qui-garbatella-fontana-della-carlotta",
+  "photo": "scritto-qui-garbatella-fontana-della-carlotta.jpg",
+  "style": "seurat",
+  "area": "Garbatella",
+  "gender": "f",
+  "place": "La Fontana della Carlotta",
+  "meta": "Garbatella · ai piedi della scalinata degli Innamorati",
+  "credit": "Foto: Dieterdreist, CC BY-SA 4.0 · Wikimedia Commons",
+  "p0": 0.38,
+  "dots": [
+   [
+    9,
+    6
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "detail": 1,
+  "cx": 0.5
+ },
+ "dipinto-qui-garbatella-piazza-sant-eurosia": {
+  "slug": "dipinto-qui-garbatella-piazza-sant-eurosia",
+  "v2": true,
+  "photo": "scritto-qui-garbatella-lotto-57-piazza-sant-eurosia.jpg",
+  "style": "van_gogh",
+  "area": "Garbatella",
+  "gender": "f",
+  "place": "Piazza Sant'Eurosia, l'arco tra i lotti",
+  "meta": "Garbatella · il quartiere fu fondato il 18 febbraio 1920",
+  "domanda": "Qual è l'arco della Garbatella che ti piace di più?",
+  "credit": "Foto: Lalupa, CC BY-SA 3.0 · Wikimedia Commons",
+  "seed": 7,
+  "cy": 0.42,
+  "zoom": 1.2
+ },
+ "dipinto-qui-garbatella-san-paolo-fuori-le-mura": {
+  "slug": "dipinto-qui-garbatella-san-paolo-fuori-le-mura",
+  "photo": "dipinto-qui-garbatella-san-paolo-fuori-le-mura.jpg",
+  "style": "klimt",
+  "area": "Garbatella",
+  "gender": "f",
+  "place": "Basilica di San Paolo fuori le mura",
+  "meta": "Ostiense (zona vicina) · mosaici della facciata 1854–1874",
+  "credit": "Foto: utente StPaul.jpg, CC BY 4.0 · Wikimedia Commons",
+  "seed": 7,
+  "cx": 0.499
+ },
+ "dipinto-qui-montesacro-ponte-nomentano": {
+  "slug": "dipinto-qui-montesacro-ponte-nomentano",
+  "photo": "chi-era-montesacro-roma-ponte-nomentano-202109231154.jpg",
+  "style": "munch",
+  "area": "Montesacro",
+  "gender": "m",
+  "place": "Ponte Nomentano",
+  "meta": "Montesacro · fortificato con due torri nell'VIII secolo",
+  "credit": "Foto: Lolli 6207, CC BY-SA 4.0 · Wikimedia Commons",
+  "seed": 7,
+  "cx": 0.5
+ },
+ "dipinto-qui-monteverde-fontana-acqua-paola": {
+  "slug": "dipinto-qui-monteverde-fontana-acqua-paola",
+  "photo": "dipinto-qui-monteverde-fontana-acqua-paola.jpg",
+  "style": "klimt",
+  "area": "Monteverde",
+  "gender": "f",
+  "place": "Fontana dell'Acqua Paola, il «Fontanone»",
+  "meta": "Gianicolo, appena fuori Monteverde, oltre Porta San Pancrazio · 1610–1614, per papa Paolo V",
+  "credit": "Foto: Labicanense, CC BY 4.0 · Wikimedia Commons",
+  "seed": 7,
+  "cx": 0.499
+ },
+ "dipinto-qui-monteverde-porta-san-pancrazio": {
+  "slug": "dipinto-qui-monteverde-porta-san-pancrazio",
+  "photo": "dipinto-qui-monteverde-porta-san-pancrazio.jpg",
+  "style": "leonardo",
+  "area": "Monteverde",
+  "gender": "f",
+  "place": "Porta San Pancrazio",
+  "meta": "Gianicolo (zona vicina) · ricostruita nel 1854 da Virginio Vespignani",
+  "credit": "Foto: Borgo Pius, CC BY 4.0 · Wikimedia Commons",
+  "seed": 7,
+  "cx": 0.499,
+  "deep_sky": true,
+  "notes_y": 100,
+  "notes": [
+   "Dell'arco e della porta,",
+   "e del modo di murarla.",
+   "Nota come il lume",
+   "batte sulla pietra."
+  ]
+ },
+ "dipinto-qui-ostia-antica-decumano-massimo": {
+  "slug": "dipinto-qui-ostia-antica-decumano-massimo",
+  "photo": "dipinto-qui-ostia-antica-decumano-massimo.jpg",
+  "style": "leonardo",
+  "area": "Ostia",
+  "gender": "m",
+  "place": "Ostia antica, il decumano massimo",
+  "meta": "Ostia Antica (zona vicina) · la via principale, sul tracciato della via Ostiense",
+  "credit": "Foto: Radosław Botev, CC BY 3.0 PL · Wikimedia Commons",
+  "seed": 7,
+  "cx": 0.56,
+  "deep_sky": true,
+  "notes_y": 110,
+  "notes": [
+   "Della via antica,",
+   "e delle colonne rotte.",
+   "Nota come il lume",
+   "lascia l'ombra a' sassi."
+  ]
+ },
+ "dipinto-qui-ostia-regina-pacis": {
+  "slug": "dipinto-qui-ostia-regina-pacis",
+  "photo": "dipinto-qui-ostia-regina-pacis.jpg",
+  "style": "klimt",
+  "area": "Ostia",
+  "gender": "f",
+  "place": "Chiesa di Santa Maria Regina Pacis",
+  "meta": "Ostia · 1919–1928 · arch. Giulio Magni",
+  "credit": "Foto: Fczarnowski, CC BY-SA 3.0 · Wikimedia Commons",
+  "seed": 7,
+  "cx": 0.5
+ },
+ "dipinto-qui-prati-ponte-regina-margherita": {
+  "slug": "dipinto-qui-prati-ponte-regina-margherita",
+  "photo": "dipinto-qui-prati-ponte-regina-margherita.jpg",
+  "style": "hokusai",
+  "area": "Prati",
+  "gender": "m",
+  "place": "Ponte Regina Margherita",
+  "meta": "Prati · 1886–1891 · arch. Angelo Vescovali",
+  "credit": "Foto: Adalberto Cencetti, CC BY-SA 4.0 · Wikimedia Commons",
+  "seed": 7
+ }
+}

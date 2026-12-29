@@ -4,3 +4,6 @@ quiz-fanfara-stacco-01.mp3,Stacco di fanfara da telequiz: due note e accordo di 
 quiz-bip-finale-01.mp3,Bip di fine tempo del conto alla rovescia,0.5,"sintetizzato dal codice dei reel (sfx_make.py), gratuito",2026-11-13
 quiz-timbro-01.mp3,Colpo di timbro su legno e carta (VERO/FALSO di Una è falsa),0.5,"sintetizzato dal codice dei reel (sfx_make.py), gratuito",2026-11-13
 quiz-carta-01.mp3,Carta da gioco che viene distribuita o girata,0.4,"sintetizzato dal codice dei reel (sfx_make.py), gratuito",2026-11-13
+quiz-gallina-01.mp3,"Verso di gallina, «co co co» (usato in Il Quizzone San Basilio Ponte Mammolo, asta delle galline)",0.6,"sintetizzato dal codice (tools/gallina.py), gratuito",2026-12-29
+quiz-gallina-02.mp3,"Verso di gallina lungo, «co co co-dè» (stesso reel)",1.0,"sintetizzato dal codice (tools/gallina.py), gratuito",2026-12-29
+quiz-gallina-03.mp3,"Starnazzo corto di gallina (stesso reel)",0.4,"sintetizzato dal codice (tools/gallina.py), gratuito",2026-12-29
